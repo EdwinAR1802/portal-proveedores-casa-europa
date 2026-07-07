@@ -1,0 +1,116 @@
+    <!DOCTYPE html>
+    <html lang="es">
+    <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Registro de Proveedor | Casa Europa</title>
+
+    <link rel="stylesheet" href="../css/styles.css" />
+    </head>
+    <body class="auth-body">
+
+    <main class="auth-page">
+        <section class="auth-card auth-card-large">
+
+        <div class="auth-logo">
+            <img src="../assets/img/logo-casa-europa.png" alt="Logo Casa Europa">
+        </div>
+
+        <h1>Registro de Proveedor</h1>
+        <h2>Westphalia Alimentos S.A.C.</h2>
+        <p class="auth-subtitle">Portal de Proveedores - Casa Europa</p>
+
+        <form id="registroProveedorForm" class="auth-form">
+
+            <div class="form-grid">
+
+            <div class="form-group">
+                <label for="ruc">RUC</label>
+                <input 
+                type="text" 
+                id="ruc" 
+                placeholder="Ingrese RUC" 
+                required
+                />
+            </div>
+
+            <div class="form-group">
+                <label for="razonSocial">Razón Social</label>
+                <input 
+                type="text" 
+                id="razonSocial" 
+                placeholder="Ingrese razón social" 
+                required
+                />
+            </div>
+
+            <div class="form-group">
+                <label for="nombreComercial">Nombre Comercial</label>
+                <input 
+                type="text" 
+                id="nombreComercial" 
+                placeholder="Ingrese nombre comercial" 
+                required
+                />
+            </div>
+
+            <div class="form-group">
+                <label for="correo">Correo</label>
+                <input 
+                type="email" 
+                id="correo" 
+                placeholder="correo@empresa.com" 
+                required
+                />
+            </div>
+
+            <div class="form-group">
+                <label for="telefono">Teléfono</label>
+                <input 
+                type="text" 
+                id="telefono" 
+                placeholder="Teléfono de contacto" 
+                required
+                />
+            </div>
+
+            <div class="form-group">
+                <label for="usuarioRegistro">Usuario</label>
+                <input 
+                type="text" 
+                id="usuarioRegistro" 
+                placeholder="Cree un usuario" 
+                required
+                />
+            </div>
+
+            <div class="form-group full-grid">
+                <label for="passwordRegistro">Contraseña</label>
+                <input 
+                type="password" 
+                id="passwordRegistro" 
+                placeholder="Cree una contraseña" 
+                required
+                />
+            </div>
+
+            </div>
+
+            <button type="submit" class="btn btn-primary full">
+            Registrar proveedor
+            </button>
+
+        </form>
+
+        <p class="auth-link">
+            ¿Ya tienes cuenta?
+            <a href="login.html">Ingresar</a>
+        </p>
+
+        </section>
+    </main>
+
+    <script src="../js/app.js"></script>
+    </body>
+    </html>

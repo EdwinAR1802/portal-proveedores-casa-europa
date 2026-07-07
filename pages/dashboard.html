@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Dashboard | Portal de Proveedores</title>
+<link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+
+<div class="layout">
+    <aside class="sidebar">
+    <h2>Casa Europa</h2>
+    <p>Portal Proveedores</p>
+
+    <nav>
+        <a href="dashboard.html" class="active">Inicio</a>
+        <a href="programar-cita.html">Programar Cita</a>
+        <a href="mis-citas.html">Mis Citas</a>
+        <a href="../index.html">Cerrar Sesión</a>
+    </nav>
+    </aside>
+
+    <main class="main-content">
+    <header class="topbar">
+        <h1>Panel Principal</h1>
+        <span>Westphalia Alimentos S.A.C.</span>
+    </header>
+
+    <section class="cards">
+        <div class="card">
+        <h3>Citas registradas</h3>
+        <p id="totalCitas">0</p>
+        </div>
+
+    </section>
+
+    <section class="panel">
+        <h2>Bienvenido al Portal de Proveedores</h2>
+        <p>
+        Desde este sistema podrá registrar sus citas de entrega de mercadería,
+        ingresar órdenes de compra, datos del transporte, conductor, placa y
+        generar una constancia para presentar en almacén.
+        </p>
+
+        <a href="programar-cita.html" class="btn btn-primary">Programar nueva cita</a>
+    </section>
+    </main>
+</div>
+
+<script src="../js/app.js"></script>
+<script src="../js/citas.js"></script>
+</body>
+</html>

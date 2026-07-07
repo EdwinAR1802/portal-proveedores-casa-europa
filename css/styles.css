@@ -1,0 +1,557 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f6f9;
+  color: #263238;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* =========================
+   LANDING / INDEX
+========================= */
+
+.landing-body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f2f21, #35291d, #7b1e1e);
+}
+
+.landing {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+}
+
+.landing-card {
+  width: 100%;
+  max-width: 780px;
+  background: rgba(255, 255, 255, 0.97);
+  padding: 35px 65px 45px;
+  border-radius: 24px;
+  text-align: center;
+  box-shadow: 0 22px 55px rgba(0, 0, 0, 0.35);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+.landing-logo {
+  width: 430px;
+  height: 220px;
+  margin: 0 auto 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.landing-logo img {
+  width: 410px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.landing-card h1 {
+  font-size: 38px;
+  color: #123524;
+  margin-bottom: 8px;
+  letter-spacing: 0.3px;
+}
+
+.landing-card h2 {
+  color: #9b1c1c;
+  font-size: 21px;
+  margin-bottom: 22px;
+}
+
+.landing-card p {
+  color: #263238;
+  line-height: 1.7;
+  font-size: 15px;
+  margin-bottom: 32px;
+}
+
+.landing-actions {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+/* =========================
+   LOGIN / REGISTRO
+========================= */
+
+.auth-body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f2f21, #35291d, #7b1e1e);
+}
+
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 35px 20px;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 500px;
+  background: rgba(255, 255, 255, 0.97);
+  padding: 36px 42px 38px;
+  border-radius: 24px;
+  box-shadow: 0 22px 55px rgba(0, 0, 0, 0.35);
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+.auth-card-large {
+  max-width: 900px;
+}
+
+.auth-logo {
+  width: 260px;
+  height: 140px;
+  margin: 0 auto 8px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.auth-logo img {
+  width: 250px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.auth-card h1 {
+  color: #123524;
+  font-size: 31px;
+  margin-bottom: 8px;
+}
+
+.auth-card h2 {
+  color: #9b1c1c;
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.auth-subtitle {
+  color: #607d8b;
+  font-size: 14px;
+  margin-bottom: 24px;
+}
+
+.auth-form {
+  margin-top: 22px;
+  text-align: left;
+}
+
+.auth-link {
+  margin-top: 22px;
+  font-size: 14px;
+  color: #37474f;
+}
+
+.auth-link a {
+  color: #9b1c1c;
+  font-weight: bold;
+}
+
+/* =========================
+   FORMULARIOS
+========================= */
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: bold;
+  color: #37474f;
+  margin-bottom: 7px;
+  font-size: 14px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #cfd8dc;
+  border-radius: 10px;
+  outline: none;
+  font-size: 14px;
+  background: #ffffff;
+  transition: all 0.25s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #9b1c1c;
+  box-shadow: 0 0 0 3px rgba(155, 28, 28, 0.12);
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 5px 22px;
+}
+
+.full-grid {
+  grid-column: 1 / 3;
+}
+
+/* =========================
+   BOTONES
+========================= */
+
+.btn {
+  display: inline-block;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 14px;
+  transition: all 0.25s ease;
+  text-align: center;
+}
+
+.btn-primary {
+  background: #9b1c1c;
+  color: white;
+}
+
+.btn-primary:hover {
+  background: #7e1717;
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  background: #e5e5e5;
+  color: #263238;
+}
+
+.btn-secondary:hover {
+  background: #d2d2d2;
+  transform: translateY(-2px);
+}
+
+.btn.full {
+  width: 100%;
+  margin-top: 8px;
+}
+
+/* =========================
+   DASHBOARD / SISTEMA
+========================= */
+
+.layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 260px;
+  background: #123524;
+  color: white;
+  padding: 25px 18px;
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: 0;
+}
+
+.sidebar h2 {
+  margin-bottom: 5px;
+  text-align: center;
+}
+
+.sidebar p {
+  font-size: 13px;
+  color: #d0d8d4;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.sidebar-logo {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.sidebar-logo img {
+  width: 165px;
+  height: auto;
+  background: #ffffff;
+  padding: 10px;
+  border-radius: 14px;
+  margin-bottom: 12px;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sidebar nav a {
+  color: white;
+  padding: 13px 15px;
+  border-radius: 9px;
+  transition: 0.3s;
+  font-size: 14px;
+}
+
+.sidebar nav a:hover,
+.sidebar nav a.active {
+  background: #9b1c1c;
+}
+
+.main-content {
+  margin-left: 260px;
+  width: calc(100% - 260px);
+  padding: 25px;
+}
+
+.topbar {
+  background: white;
+  padding: 22px 25px;
+  border-radius: 14px;
+  margin-bottom: 25px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.topbar h1 {
+  color: #123524;
+  font-size: 28px;
+}
+
+.topbar span {
+  color: #607d8b;
+  font-size: 14px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.card {
+  background: white;
+  padding: 26px;
+  border-radius: 14px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+  border-left: 5px solid #9b1c1c;
+}
+
+.card h3 {
+  color: #607d8b;
+  margin-bottom: 12px;
+  font-size: 16px;
+}
+
+.card p {
+  font-size: 36px;
+  font-weight: bold;
+  color: #9b1c1c;
+}
+
+.panel {
+  background: white;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.panel h2 {
+  color: #123524;
+  margin-bottom: 15px;
+}
+
+.panel p {
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+/* =========================
+   TABLAS
+========================= */
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.data-table th {
+  background: #123524;
+  color: white;
+  padding: 13px;
+  text-align: left;
+}
+
+.data-table td {
+  padding: 13px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.data-table tr:hover {
+  background: #f8f8f8;
+}
+
+.status {
+  padding: 7px 11px;
+  border-radius: 18px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.status.registrada {
+  background: #fff3cd;
+  color: #856404;
+}
+
+/* =========================
+   CONSTANCIA / PDF
+========================= */
+
+.confirmation-box {
+  border: 2px solid #123524;
+  padding: 28px;
+  border-radius: 12px;
+  margin-bottom: 22px;
+  background: #fafafa;
+}
+
+.confirmation-box h2 {
+  text-align: center;
+  color: #9b1c1c;
+  margin-bottom: 22px;
+}
+
+.confirmation-box p {
+  margin-bottom: 9px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+  .landing-card {
+    max-width: 95%;
+    padding: 30px 25px 35px;
+  }
+
+  .landing-logo {
+    width: 280px;
+    height: 150px;
+  }
+
+  .landing-logo img {
+    width: 270px;
+  }
+
+  .landing-card h1 {
+    font-size: 30px;
+  }
+
+  .auth-card {
+    padding: 30px 24px;
+  }
+
+  .auth-logo {
+    width: 210px;
+    height: 115px;
+  }
+
+  .auth-logo img {
+    width: 200px;
+  }
+
+  .sidebar {
+    position: relative;
+    width: 100%;
+  }
+
+  .layout {
+    flex-direction: column;
+  }
+
+  .main-content {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  .cards,
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .full-grid {
+    grid-column: 1;
+  }
+
+  .topbar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .data-table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+}
+
+/* =========================
+   IMPRESIÓN PDF
+========================= */
+
+@media print {
+  body {
+    background: white;
+  }
+
+  .sidebar,
+  .topbar,
+  .btn {
+    display: none !important;
+  }
+
+  .main-content {
+    margin-left: 0;
+    width: 100%;
+    padding: 0;
+  }
+
+  .panel {
+    box-shadow: none;
+    padding: 0;
+  }
+
+  .confirmation-box {
+    border: 2px solid #000;
+    background: white;
+  }
+}
