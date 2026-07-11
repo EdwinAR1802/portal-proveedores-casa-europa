@@ -6,5 +6,6 @@
         return;
     }
 
+    document.title = "Constancia de Cita - Casa Europa";
     window.print();
     }

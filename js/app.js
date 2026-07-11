@@ -61,3 +61,19 @@
         citasPendientes.textContent = citas.filter(cita => cita.estado === "Registrada").length;
     }
     }
+
+        const passwordInput = document.getElementById("password");
+    const togglePassword = document.getElementById("togglePassword");
+
+    if (passwordInput && togglePassword) {
+    togglePassword.addEventListener("click", () => {
+        const passwordVisible = passwordInput.type === "text";
+
+        passwordInput.type = passwordVisible ? "password" : "text";
+        togglePassword.textContent = passwordVisible ? "👁" : "🙈";
+        togglePassword.setAttribute(
+        "aria-label",
+        passwordVisible ? "Mostrar contraseña" : "Ocultar contraseña"
+        );
+    });
+    }

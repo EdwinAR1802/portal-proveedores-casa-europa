@@ -99,6 +99,110 @@
 
     const proveedor = JSON.parse(localStorage.getItem("proveedorCasaEuropa")) || {};
 
+    const nombreProveedor = proveedor.razonSocial || "Proveedor registrado";
+    const numeroCita = cita.id || "-";
+
+    const textoQR = `
+    Portal de Proveedores Casa Europa
+    N° Cita: ${numeroCita}
+    Proveedor: ${nombreProveedor}
+    Fecha: ${cita.fecha}
+    Horario: ${cita.horario}
+    Almacén: ${cita.almacen}
+    Placa: ${cita.placa}
+    `;
+
+    const qrUrl = "https://api.qrserver.com/v1/create-qr-code/?size=140x140&data=" + encodeURIComponent(textoQR);
+
+    detalleCita.innerHTML = `
+        <div class="constancia-header">
+        <div class="constancia-logo">
+            <img src="../assets/img/logo-casa-europa.png" alt="Logo Casa Europa">
+        </div>
+
+        <div class="constancia-title">
+            <h2>Constancia de Cita de Entrega</h2>
+            <p>Westphalia Alimentos S.A.C.</p>
+            <p><strong>Nombre comercial:</strong> Casa Europa</p>
+        </div>
+        </div>
+
+        <hr>
+
+        <div class="constancia-body">
+        <p><strong>Señores:</strong></p>
+        <p class="proveedor-nombre">${nombreProveedor}</p>
+
+        <p>
+            Usted tiene una cita para la entrega de mercadería en los almacenes de
+            <strong>Westphalia Alimentos S.A.C. - Casa Europa</strong>, según el siguiente detalle:
+        </p>
+
+        <table class="constancia-table">
+            <tr>
+            <td><strong>Fecha:</strong></td>
+            <td>${cita.fecha}</td>
+            </tr>
+
+            <tr>
+            <td><strong>Hora:</strong></td>
+            <td>${cita.horario}</td>
+            </tr>
+
+            <tr>
+            <td><strong>Número de cita:</strong></td>
+            <td>${numeroCita}</td>
+            </tr>
+
+            <tr>
+            <td><strong>Almacén de entrega:</strong></td>
+            <td>${cita.almacen}</td>
+            </tr>
+
+            <tr>
+            <td><strong>Peso:</strong></td>
+            <td>${cita.peso} KG</td>
+            </tr>
+
+            <tr>
+            <td><strong>Cantidad de bultos:</strong></td>
+            <td>${cita.bultos}</td>
+            </tr>
+
+            <tr>
+            <td><strong>Empresa de transporte:</strong></td>
+            <td>${cita.transporte}</td>
+            </tr>
+
+            <tr>
+            <td><strong>Conductor:</strong></td>
+            <td>${cita.conductor}</td>
+            </tr>
+
+            <tr>
+            <td><strong>DNI conductor:</strong></td>
+            <td>${cita.dniConductor}</td>
+            </tr>
+
+            <tr>
+            <td><strong>Placa:</strong></td>
+            <td>${cita.placa}</td>
+            </tr>
+        </table>
+
+        <div class="constancia-qr">
+            <img src="${qrUrl}" alt="Código QR de la cita">
+            <p>Validación de cita</p>
+        </div>
+
+        <p class="constancia-footer">
+            El proveedor deberá imprimir esta constancia y presentarla en almacén
+            al momento de la entrega de mercadería.
+        </p>
+        </div>
+    `;
+    }
+
     detalleCita.innerHTML = `
         <h2>Constancia de Cita de Entrega</h2>
 
@@ -118,7 +222,7 @@
         <p><strong>Orden de Compra:</strong> ${cita.ordenCompra}</p>
         <p><strong>Cantidad de bultos:</strong> ${cita.bultos}</p>
         <p><strong>Cantidad de ítems:</strong> ${cita.items}</p>
-        <p><strong>Peso aproximado:</strong> ${cita.peso} KG</p>
+        <p><strong>Peso aproximado:</strong> ${cita.peso} KG</p>cargarDetalleCita
         <br>
 
         <p><strong>Empresa de transporte:</strong> ${cita.transporte}</p>
