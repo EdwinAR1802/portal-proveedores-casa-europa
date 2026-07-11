@@ -1,3 +1,7 @@
+/* =========================
+   RESET GENERAL
+========================= */
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -430,6 +434,10 @@ a {
   color: #856404;
 }
 
+.text-center {
+  text-align: center;
+}
+
 /* =========================
    CONSTANCIA / PDF
 ========================= */
@@ -450,6 +458,99 @@ a {
 
 .confirmation-box p {
   margin-bottom: 9px;
+}
+
+.constancia-header {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin-bottom: 18px;
+}
+
+.constancia-logo {
+  width: 160px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.constancia-logo img {
+  width: 145px;
+  height: auto;
+  object-fit: contain;
+}
+
+.constancia-title {
+  flex: 1;
+  text-align: center;
+}
+
+.constancia-title h2 {
+  color: #9b1c1c;
+  margin-bottom: 8px;
+  font-size: 24px;
+}
+
+.constancia-title p {
+  margin-bottom: 4px;
+}
+
+.constancia-body {
+  font-size: 15px;
+  color: #263238;
+}
+
+.proveedor-nombre {
+  font-weight: bold;
+  font-size: 17px;
+  margin-bottom: 18px;
+  text-transform: uppercase;
+}
+
+.constancia-texto {
+  margin-bottom: 18px;
+  line-height: 1.6;
+}
+
+.constancia-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 18px;
+  margin-bottom: 20px;
+}
+
+.constancia-table td {
+  padding: 9px 10px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.constancia-table td:first-child {
+  width: 230px;
+  color: #123524;
+}
+
+.constancia-qr {
+  text-align: center;
+  margin: 25px 0;
+}
+
+.constancia-qr img {
+  width: 150px;
+  height: 150px;
+}
+
+.constancia-qr p {
+  font-size: 13px;
+  color: #607d8b;
+  margin-top: 6px;
+}
+
+.constancia-footer {
+  margin-top: 25px;
+  padding-top: 15px;
+  border-top: 1px solid #cfd8dc;
+  font-weight: bold;
+  text-align: justify;
 }
 
 /* =========================
@@ -522,159 +623,21 @@ a {
     overflow-x: auto;
     white-space: nowrap;
   }
+
+  .constancia-header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .constancia-logo {
+    justify-content: center;
+  }
 }
 
 /* =========================
    IMPRESIÓN PDF
 ========================= */
 
-@media print {
-  body {
-    background: white;
-  }
-
-  .sidebar,
-  .topbar,
-  .btn {
-    display: none !important;
-  }
-
-  .main-content {
-    margin-left: 0;
-    width: 100%;
-    padding: 0;
-  }
-
-  .panel {
-    box-shadow: none;
-    padding: 0;
-  }
-
-  .confirmation-box {
-    border: 2px solid #000;
-    background: white;
-  }
-}
-
-.password-field {
-  position: relative;
-  width: 100%;
-}
-
-.password-field input {
-  width: 100%;
-  padding-right: 48px;
-}
-
-.toggle-password {
-  position: absolute;
-  top: 50%;
-  right: 14px;
-  transform: translateY(-50%);
-  border: none;
-  background: transparent;
-  cursor: pointer;
-  font-size: 18px;
-  line-height: 1;
-  padding: 4px;
-}
-
-.toggle-password:focus {
-  outline: none;
-}
-
-/* =========================
-   CONSTANCIA DE CITA
-========================= */
-
-.constancia-header {
-  display: flex;
-  align-items: center;
-  gap: 25px;
-  margin-bottom: 18px;
-}
-
-.constancia-logo {
-  width: 160px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.constancia-logo img {
-  width: 145px;
-  height: auto;
-  object-fit: contain;
-}
-
-.constancia-title {
-  flex: 1;
-  text-align: center;
-}
-
-.constancia-title h2 {
-  color: #9b1c1c;
-  margin-bottom: 8px;
-  font-size: 24px;
-}
-
-.constancia-title p {
-  margin-bottom: 4px;
-}
-
-.constancia-body {
-  font-size: 15px;
-  color: #263238;
-}
-
-.proveedor-nombre {
-  font-weight: bold;
-  font-size: 17px;
-  margin-bottom: 18px;
-}
-
-.constancia-table {
-  width: 100%;
-  border-collapse: collapse;
-  margin-top: 18px;
-  margin-bottom: 20px;
-}
-
-.constancia-table td {
-  padding: 9px 10px;
-  border-bottom: 1px solid #e0e0e0;
-}
-
-.constancia-table td:first-child {
-  width: 230px;
-  color: #123524;
-}
-
-.constancia-qr {
-  text-align: center;
-  margin: 25px 0;
-}
-
-.constancia-qr img {
-  width: 140px;
-  height: 140px;
-}
-
-.constancia-qr p {
-  font-size: 13px;
-  color: #607d8b;
-  margin-top: 6px;
-}
-
-.constancia-footer {
-  margin-top: 25px;
-  padding-top: 15px;
-  border-top: 1px solid #cfd8dc;
-  font-weight: bold;
-  text-align: justify;
-}
-
-/* Mejora de impresión de constancia */
 @media print {
   body {
     background: white;
@@ -712,5 +675,10 @@ a {
 
   .constancia-table td {
     border-bottom: 1px solid #ccc;
+  }
+
+  .constancia-qr img {
+    width: 140px;
+    height: 140px;
   }
 }
